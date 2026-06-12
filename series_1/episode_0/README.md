@@ -20,17 +20,3 @@ We believe in linguistic sovereignty and universal access to clean technical phi
 ### 📄 Written Manifesto
 *   **Medium Article:** [medium_article.md](medium_article.md)
 *   **Cover Banner:** [medium_banner.png](medium_banner.png)
-
----
-
-## 🎬 Shorts Production Pipeline
-
-Each Shorts clip is isolated in its own folder under the `shorts/` directory, containing:
-*   `config.yaml` — Parameters for clipping timestamps, font settings, and layout positioning.
-*   `captions.sbv` — Segmented subtitles (max 8-10 words per line).
-*   `short.md` — Platform-ready titles, descriptions, and hashtags.
-
-To render any of the Shorts locally, use the rendering engine:
-```bash
-./generate_short.py shorts/short_<name>_en/config.yaml
-```
