@@ -17,6 +17,12 @@ The first season explores the core foundations of software development in the Cn
 - _Episode 2: Deterministic Checkers_ (Upcoming)
 - _Episode 3: One Logic — Many UI (OLMUI)_ (Upcoming)
 
+### 📁 [News Series: Developer Updates & Sovereignty Analyses](news/README.md)
+
+Deconstruction of IDE updates, security warnings, and real-world implementation of zero-dependency Node.js tools.
+
+- **[Episode 1: VS Code 1.124 Autopilot Deconstruction](news/001-VSCode-1-124/README.md)** — Unmonitored agent loops, setting up strict TDD bounds, and database-level caching.
+
 ---
 
 _NaN•Web is fully open-source and community-oriented. Reclaim your developer sovereignty._
